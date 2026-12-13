@@ -160,8 +160,7 @@ These coefficients describe relationships learned by the model and should not be
 ```text
 telecom-customer-churn/
 │
-├── notebooks/
-│   └── Telecom_customer_churn.ipynb
+├── Telecom_customer_churn.ipynb
 │
 ├── README.md
 ├── requirements.txt
