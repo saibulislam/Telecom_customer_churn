@@ -1,7 +1,6 @@
 # Telecom Customer Churn Prediction
 
-A machine learning project to analyze customer churn patterns and predict which customers are likely to leave a telecommunications company. Logistic Regression model has highest churn recall with 79%. Customer with Month-to-Month contract has highest churn rate at 42.7%
-
+A machine learning project to analyze customer churn patterns and predict which customers are likely to leave a telecommunications company. Predicts telecom customer churn with logistic regression (ROC-AUC 0.84, 5-fold CV 0.85). Month-to-month customers churn at 42.7% versus 2.8% for two-year contracts; tenure under 12 months and electronic-check payment are the other strongest risk signals.
 ## Overview
 
 Customer churn occurs when customers stop using a company's services. Understanding the factors associated with churn can help businesses identify customers at risk and improve customer retention.
