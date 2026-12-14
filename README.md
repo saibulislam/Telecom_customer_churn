@@ -1,6 +1,6 @@
 # Telecom Customer Churn Prediction
 
-A machine learning project to analyze customer churn patterns and predict which customers are likely to leave a telecommunications company.
+A machine learning project to analyze customer churn patterns and predict which customers are likely to leave a telecommunications company. Logistic Regression model has highest churn recall with 79%. Customer with Month-to-Month contract has highest churn rate at 42.7%
 
 ## Overview
 
@@ -167,14 +167,6 @@ telecom-customer-churn/
 └── .gitignore
 ```
 
-## Future Improvements
-
-- Correct and compare ROC-AUC for both models.
-- Apply hyperparameter tuning.
-- Experiment with additional classification algorithms.
-- Use a preprocessing pipeline for categorical encoding.
-- Optimize the classification threshold.
-- Investigate feature importance and customer retention strategies.
 
 ## Author
 
