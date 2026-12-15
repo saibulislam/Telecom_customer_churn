@@ -161,6 +161,10 @@ telecom-customer-churn
 │
 ├── README.md
 ├── requirements.txt
+├── images
+|    └── roc.png
+|    └── pr_curve.png
+|    └── confusion_matrices   
 └── .gitignore
 ```
 
