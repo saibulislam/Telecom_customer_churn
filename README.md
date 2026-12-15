@@ -89,6 +89,7 @@ Two classification algorithms were explored.
 
 - Trained an initial baseline model.
 - Also experimented with `class_weight='balanced'`.
+- Classification threshold chosen from out-of-fold predictions on the training set to match logistic regression's ~79% recall, then applied once to the test set.
 
 ### 6. Model Evaluation
 
