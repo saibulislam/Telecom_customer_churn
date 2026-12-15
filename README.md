@@ -113,25 +113,14 @@ Evaluation on the test set of 1,409 customers:
 | Metric | Logistic Regression | Random Forest |
 |---|---:|---:|
 | Accuracy | 74% | 79% |
-| Churn Precision | 51% | 63% |
-| Churn Recall | 79% | 50% |
-| Churn F1-score | 62% | 56% |
+| Churn Precision | 51% | 49% |
+| Churn Recall | 79% | 79% |
+| Churn F1-score | 62% | 60% |
 | ROC-AUC | 0.8414 | 0.8224 |
+| 5 Fold CV ROC-AUC | 0.845 ± 0.011 | 0.822 ± 0.014 |
 
-**Logistic Regression** identified a larger proportion of actual churn customers, achieving 79% recall.
-
-**Random Forest** achieved higher accuracy and precision, but its recall was lower at 50%.
-
-### Logistic Regression Cross-Validation
-
-Using 5-fold cross-validation:
-
-| Metric | Mean | Standard Deviation |
-|---|---:|---:|
-| ROC-AUC | 0.8455 | 0.0110 |
-| Recall | 0.8031 | 0.0249 |
-
-The relatively small standard deviations indicate that Logistic Regression's performance was reasonably consistent across the five folds.
+- LR at the default 0.5 threshold; RF at threshold 0.24, chosen to match LR's recall.
+- At matched recall the two models have nearly identical precision. Logistic regression leads by about 0.02 ROC-AUC under 5-fold CV."
 
 ## Feature Analysis
 
@@ -158,7 +147,7 @@ These coefficients describe relationships learned by the model and should not be
 ## Repository Structure
 
 ```text
-telecom-customer-churn/
+telecom-customer-churn
 │
 ├── Telecom_customer_churn.ipynb
 │
