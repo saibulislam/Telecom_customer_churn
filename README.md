@@ -120,7 +120,16 @@ Evaluation on the test set of 1,409 customers:
 | 5 Fold CV ROC-AUC | 0.845 ± 0.011 | 0.822 ± 0.014 |
 
 - LR at the default 0.5 threshold; RF at threshold 0.24, chosen to match LR's recall.
-- At matched recall the two models have nearly identical precision. Logistic regression leads by about 0.02 ROC-AUC under 5-fold CV."
+- At matched recall the two models have nearly identical precision. Logistic regression leads by about 0.02 ROC-AUC under 5-fold CV.
+
+  <img width="900" height="750" alt="roc" src="https://github.com/user-attachments/assets/2d6b8b9b-1973-47e6-83da-3ceb1486c46c" />
+![ROC curve](images/roc.png)
+
+<img width="900" height="750" alt="pr_curve" src="https://github.com/user-attachments/assets/d09db415-126a-49b9-ae0a-fb179154252c" />
+![Precision-recall curve](images/pr_curve.png)
+
+<img width="1500" height="600" alt="confusion_matrices" src="https://github.com/user-attachments/assets/def0db49-3e7c-457f-81cd-5be3bb1a681b" />
+![Confusion matrices](images/confusion_matrices.png)
 
 ## Feature Analysis
 
