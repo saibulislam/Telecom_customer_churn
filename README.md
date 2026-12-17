@@ -118,9 +118,14 @@ Evaluation on the test set of 1,409 customers:
 | Churn Recall | 78% | 81% |
 | Churn F1-score | 62% | 61% |
 | ROC-AUC | 0.8414 | 0.8224 |
-| 5 Fold CV ROC-AUC | 0.845 ± 0.011 | 0.822 ± 0.014 |
+| 5 Fold CV ROC-AUC | 0.845 ± 0.014 | 0.824 ± 0.012 |
+|5-fold CV recall |	0.804 ± 0.021	| 0.474 ± 0.020 |
 
--Thresholds for both models were chosen on out-of-fold training predictions to target 79% recall, then applied once to the test set (1,409 customers). Test recall landed at 78% for LR and 81% for RF. Precision is nearly identical (0.51 vs 0.49). RF catches 12 more churners (303 vs 291) at the cost of 43 more false alarms (320 vs 277). Logistic regression leads by about 0.02 ROC-AUC under 5-fold CV.
+- Thresholds for both models were chosen on out-of-fold training predictions to target 79% recall (LR 0.516, RF 0.23), then applied once to the test set (1,409 customers). Test recall landed at 78% for LR and 81% for RF, with nearly identical precision (0.51 vs 0.49). RF catches 12 more churners (303 vs 291) at the cost of 43 more false alarms (320 vs 277).
+
+- Logistic regression leads by about 0.02 ROC-AUC on average under 5-fold CV (0.845 vs 0.824). Fold-to-fold spread is 0.012-0.014, so the models are close.
+
+- Note: 5-fold CV recall at the default 0.5 threshold is 0.804 ± 0.021 for LR and 0.474 ± 0.020 for RF. That gap reflects where each model's probabilities fall relative to 0.5, not ranking ability. At the tuned thresholds above, test recall is 0.78 vs 0.81.
 
 
 ![Confusion matrices](images/confusion_matrices.png)
