@@ -112,20 +112,15 @@ Evaluation on the test set of 1,409 customers:
 
 | Metric | Logistic Regression | Random Forest |
 |---|---:|---:|
-| Accuracy | 74% | 79% |
+| Threshold (out-of-fold) |	0.516 |	0.23 |
+| Accuracy | 74% | 72% |
 | Churn Precision | 51% | 49% |
-| Churn Recall | 79% | 79% |
-| Churn F1-score | 62% | 60% |
+| Churn Recall | 78% | 81% |
+| Churn F1-score | 62% | 61% |
 | ROC-AUC | 0.8414 | 0.8224 |
 | 5 Fold CV ROC-AUC | 0.845 ± 0.011 | 0.822 ± 0.014 |
 
-- LR at the default 0.5 threshold; RF at threshold 0.24, chosen to match LR's recall.
-- At matched recall the two models have nearly identical precision. Logistic regression leads by about 0.02 ROC-AUC under 5-fold CV.
-
-![ROC curve](images/roc.png)
-
-
-![Precision-recall curve](images/pr_curve.png)
+-Thresholds for both models were chosen on out-of-fold training predictions to target 79% recall, then applied once to the test set (1,409 customers). Test recall landed at 78% for LR and 81% for RF. Precision is nearly identical (0.51 vs 0.49). RF catches 12 more churners (303 vs 291) at the cost of 43 more false alarms (320 vs 277). Logistic regression leads by about 0.02 ROC-AUC under 5-fold CV.
 
 
 ![Confusion matrices](images/confusion_matrices.png)
@@ -149,6 +144,7 @@ These coefficients describe relationships learned by the model and should not be
 - Pandas
 - NumPy
 - Scikit-learn
+- Matplotlib
 - Jupyter Notebook
 - Google Colab
 
@@ -159,11 +155,11 @@ telecom-customer-churn
 │
 ├── Telecom_customer_churn.ipynb
 │
+├── Data
+|  └── dataset.csv
 ├── README.md
 ├── requirements.txt
 ├── images
-|    └── roc.png
-|    └── pr_curve.png
 |    └── confusion_matrices   
 └── .gitignore
 ```
