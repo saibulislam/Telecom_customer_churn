@@ -160,8 +160,8 @@ telecom-customer-churn
 │
 ├── Telecom_customer_churn.ipynb
 │
-├── Data
-|  └── dataset.csv
+├── Data/
+|  └── WA_Fn-UseC_-Telco-Customer-Churn.csv
 ├── README.md
 ├── requirements.txt
 ├── images
